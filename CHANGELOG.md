@@ -1,3 +1,10 @@
+## 0.11.1
+### Fixed
+* `Scrollable.ensureVisible` no longer scrolls to the end of the list when the target is in a visible section (https://github.com/letsar/flutter_sticky_header/pull/126). As a consequence, the revealed item is now always aligned at the top of the viewport, under its pinned header.
+
+### Changed
+* New README, and a smaller package: the images are no longer published with it.
+
 ## 0.11.0
 ### Added
 * `stickToEnd` parameter on `SliverStickyHeader` and `SliverStickyHeader.builder`. The header is displayed after its sliver and sticks to the end of the viewport: at the top in a reversed list (e.g. a chat) or for the slivers before the `center` of a `CustomScrollView`, and as a sticky footer in a list which is not reversed (https://github.com/letsar/flutter_sticky_header/pull/123).
